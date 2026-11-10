@@ -1,0 +1,1 @@
+Bem-vindo a documentação oficial e planejamento do ecossistema **Care Sync**, uma solução híbrida de IoT e aplicação web voltada ao controle, dispensação e monitoramento da administração de medicamentos.
