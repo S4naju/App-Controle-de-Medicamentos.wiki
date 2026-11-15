@@ -35,4 +35,4 @@
 - [ ] Realizar teste ponta a ponta do fluxo básico com materiais simulados.
 - [ ] Corrigir falhas de integração identificadas na sprint.
 - [ ] Registrar limitações técnicas para as próximas releases.
-- [ ] Documentar como executar a primeira versão.
+- ~~Documentar como executar a primeira versão.~~
