@@ -4,7 +4,6 @@
 - [ Página Inicial](Home)
 
 **Planejamento**
-- [ Plano de Releases e Sprints](Plano-de-Releases-e-Sprints)
 - [Release 1](Release-1)
 - [Release 2 - Sprint 1](Release-2---Sprint-1)
 - [Release 2 - Sprint 2](Release-2---Sprint-2)
