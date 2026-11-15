@@ -3,8 +3,8 @@
 
 ## Infraestrutura e integração inicial
 
-- [x ] Configurar o backend em C# / ASP.NET Core.
-- [X]Configurar o banco PostgreSQL no Supabase.
+- [ ] Configurar o backend em C# / ASP.NET Core.
+- ~~Configurar o banco PostgreSQL no Supabase.~~
 - [ ] Criar a estrutura inicial do aplicativo React.
 - [ ] Inserir dados de teste no banco.
 - [ ] Preparar o firmware do ESP32.
