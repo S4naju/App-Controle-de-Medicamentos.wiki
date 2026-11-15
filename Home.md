@@ -1,7 +1,7 @@
 # Care Sync — Plano do Projeto
 
 **Projeto:** Care Sync — Dispensador Inteligente de Medicamentos  
-**Atividade:** A4.1-PIES — Elaboração do Plano do Projeto  
+**Atividade:**Elaboração do Plano do Projeto  
 **Status:** planejamento do MVP; entregas ainda sujeitas à validação da equipe.
 
 ## Identificação e objetivo
