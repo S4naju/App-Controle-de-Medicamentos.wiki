@@ -1,4 +1,3 @@
-
 **Duração:** 1 semana  
 **Objetivo:** Adicionar a detecção de retirada do medicamento e o controle dos intervalos entre doses.
 
