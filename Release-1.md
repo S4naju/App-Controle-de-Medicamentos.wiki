@@ -1,4 +1,3 @@
-# Release 1 — Sprint R1
 
 **Duração:** 2 semanas  
 **Objetivo:** Entregar a primeira versão funcional do protótipo Care Sync, integrando cadastro básico, programação de doses, sinalização local e abertura do compartimento correto.
