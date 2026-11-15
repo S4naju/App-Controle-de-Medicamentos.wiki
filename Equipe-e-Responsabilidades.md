@@ -1,5 +1,3 @@
- Equipe e Responsabilidades
-
 Esta página apresenta a divisão inicial da equipe responsável pelo desenvolvimento do projeto **Care Sync**.
 
 ## Responsáveis pelo aplicativo
