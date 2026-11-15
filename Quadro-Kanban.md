@@ -1,7 +1,5 @@
 # Quadro Kanban
 
-A atividade A4.2 exige configurar e utilizar um quadro para monitorar o trabalho da equipe.
-
 **Link do GitHub Project:** **https://github.com/users/S4naju/projects/8/views/1 **
 
 ## Estrutura sugerida
