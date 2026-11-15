@@ -3,7 +3,7 @@
 
 ## Infraestrutura e integração inicial
 
-- [ ] Configurar o backend em C# / ASP.NET Core.
+- [x ] Configurar o backend em C# / ASP.NET Core.
 - [X]Configurar o banco PostgreSQL no Supabase.
 - [ ] Criar a estrutura inicial do aplicativo React.
 - [ ] Inserir dados de teste no banco.
