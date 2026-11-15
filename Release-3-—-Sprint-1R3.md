@@ -10,7 +10,3 @@
 | R3-04 | Correções | Corrigir defeitos de maior prioridade | Issues vinculadas e encerradas |
 | R3-05 | Dívida técnica | Refatorar pontos críticos e documentar limitações | Revisão técnica e Wiki atualizada |
 | R3-06 | Entrega | Preparar demonstração do MVP e relatório de resultados | Vídeo, apresentação ou checklist de aceite |
-
-## Acompanhamento
-
-Ao final de cada sprint, preencher: **data**, **responsáveis**, **planejado**, **entregue**, **defeitos**, **dívidas técnicas**, **impedimentos** e **decisões**.
