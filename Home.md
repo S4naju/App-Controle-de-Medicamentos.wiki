@@ -1,10 +1,10 @@
-# Care Sync — Plano do Projeto (A4.1-PIES)
+# Care Sync — Plano do Projeto
 
 **Projeto:** Care Sync — Dispensador Inteligente de Medicamentos  
 **Atividade:** A4.1-PIES — Elaboração do Plano do Projeto  
 **Status:** planejamento do MVP; entregas ainda sujeitas à validação da equipe.
 
-## Identificação e objetivo do MVP
+## Identificação e objetivo
 
 O **Care Sync** é uma solução acadêmica que integra um dispensador IoT a um aplicativo e a um serviço de backend. Seu objetivo é permitir o cadastro de tratamentos, acompanhar intervalos entre doses, sinalizar o momento de disponibilização do medicamento e registrar a **retirada do compartimento por um sensor de peso**. O sistema também pretende informar usuários autorizados sobre eventos e atrasos.
 
