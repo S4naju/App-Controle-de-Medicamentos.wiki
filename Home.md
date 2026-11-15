@@ -28,7 +28,6 @@ O sensor detecta **retirada**, não comprova ingestão. O MVP será validado com
 | Release 3 | Sprint 1R3 | 1 semana | Alertas, testes integrados, correções e consolidação |
 | **Total** | **4 sprints** | **5 semanas** | **3 releases** |
 
----
 
 ## Páginas e artefatos
 
