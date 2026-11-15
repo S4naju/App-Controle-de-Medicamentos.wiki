@@ -1,4 +1,4 @@
-### Care Sync — A4.1-PIES
+### Care Sync 
 
 - [ Home](Home)
 - [ Plano de Releases e Sprints](Plano-de-Releases-e-Sprints)
