@@ -14,6 +14,6 @@
 
 | Data | Mudança | Motivo | Responsável |
 |---|---|---|---|
-| [DATA] | Plano inicial A4.1 | Organização do MVP | [NOME] |
+| [DATA] | Plano inicial | Organização do MVP | [NOME] |
 
 Atualizar esta página e o [Plano de Releases e Sprints](Plano-de-Releases-e-Sprints) sempre que houver alteração relevante.
