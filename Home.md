@@ -28,7 +28,7 @@ O sensor detecta **retirada**, não comprova ingestão. O MVP será validado com
 | Release 3 | Sprint 1R3 | 1 semana | Alertas, testes integrados, correções e consolidação |
 | **Total** | **4 sprints** | **5 semanas** | **3 releases** |
 
-> **Atenção ao enunciado:** a introdução da atividade menciona 2 releases e 4 semanas, mas a estrutura obrigatória detalhada apresenta 3 releases e 5 semanas. Este plano segue a **tabela obrigatória**; confirmar com o professor antes da entrega.
+---
 
 ## Páginas e artefatos
 
