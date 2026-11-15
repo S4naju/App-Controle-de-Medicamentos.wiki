@@ -2,12 +2,11 @@
 
 Preencher com os integrantes reais da equipe. Os papéis abaixo são sugestões de organização, não atribuições confirmadas.
 
-| Integrante | Papel / responsabilidade | GitHub | Sprints |
+| Integrante | Papel / responsabilidade | GitHub |
 |---|---|---|---|
-| [NOME 1] | Coordenação, requisitos e Wiki | [@usuario] | R1–1R3 |
-| [NOME 2] | Frontend e experiência do usuário | [@usuario] | R1–2R2 |
-| [NOME 3] | Backend, banco e segurança | [@usuario] | R1–1R3 |
-| [NOME 4] | ESP32, servo e sensor de peso | [@usuario] | R1–1R3 |
+| [Raimundo Guilherme] | Banco de Dados, requisitos, wiki e Backend | [@usuario] |
+| [Ana julia] | Frontend, wiki e Banco de Dados | [@usuario] |
+| [Maycom] | Backend, banco de dados e Segurança | [@usuario] |
 
 ## Rotina de acompanhamento
 
