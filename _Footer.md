@@ -1,1 +1,1 @@
-sla
+Care Sync • Plano de desenvolvimento incremental do MVP • Documentação sujeita a atualização pela equipe.
