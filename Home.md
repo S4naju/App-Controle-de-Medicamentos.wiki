@@ -1,21 +1,43 @@
-# Care Sync — Wiki do Projeto
+# Care Sync — Plano do Projeto (A4.1-PIES)
 
-**Bem-vindo à Wiki do Care Sync!**
+**Projeto:** Care Sync — Dispensador Inteligente de Medicamentos  
+**Atividade:** A4.1-PIES — Elaboração do Plano do Projeto  
+**Status:** planejamento do MVP; entregas ainda sujeitas à validação da equipe.
 
-O **Care Sync** é um projeto acadêmico de dispensação inteligente de medicamentos. Ele integra um dispensador com ESP32, um sistema web/aplicativo, um backend e um banco de dados para cadastrar tratamentos, acompanhar o funcionamento do equipamento e registrar a **retirada** de doses por sensor de peso.
+## Identificação e objetivo do MVP
 
-Os **artefatos, as decisões técnicas e o planejamento** estão organizados nas páginas do menu lateral.
+O **Care Sync** é uma solução acadêmica que integra um dispensador IoT a um aplicativo e a um serviço de backend. Seu objetivo é permitir o cadastro de tratamentos, acompanhar intervalos entre doses, sinalizar o momento de disponibilização do medicamento e registrar a **retirada do compartimento por um sensor de peso**. O sistema também pretende informar usuários autorizados sobre eventos e atrasos.
 
-> **Estado do projeto:** documentação e funcionalidades em desenvolvimento. O sensor confirma a retirada do compartimento, não a ingestão do medicamento. O protótipo não deve ser tratado como dispositivo médico validado.
+O sensor detecta **retirada**, não comprova ingestão. O MVP será validado com materiais simulados, sem uso clínico.
 
-## Navegação rápida
+## Solução proposta
 
-- [Visão Geral](Visão-Geral)
-- [Requisitos do Sistema](Requisitos-do-Sistema)
-- [Arquitetura do Sistema](Arquitetura-do-Sistema)
-- [Banco de Dados](Banco-de-Dados)
-- [Hardware e Funcionamento](Hardware-e-Funcionamento)
-- [Segurança e Acesso](Segurança-e-Acesso)
-- [Planejamento e Releases](Planejamento-e-Releases)
-- [Testes e Validação](Testes-e-Validação)
-- [Decisões e Pendências](Decisões-e-Pendências)
+- **Dispensador:** ESP32, servo motor, LED, buzzer e sensor de peso.
+- **Aplicativo/web:** cadastro e consulta de tratamentos e acompanhamento do dispensador.
+- **Backend:** C# / ASP.NET Core para regras, integração e eventos.
+- **Dados:** PostgreSQL/Supabase para persistência e histórico.
+- **Acesso:** mais de um aplicativo pode ser autorizado a acompanhar o mesmo dispensador.
+
+## Planejamento resumido
+
+| Release | Sprint | Duração | Meta |
+|---|---|---|---|
+| Release 1 | Sprint R1 | 2 semanas | Primeira versão funcional: cadastro básico, comunicação e liberação simulada |
+| Release 2 | Sprint 1R2 | 1 semana | Sensor de peso, histórico e controle de intervalo |
+| Release 2 | Sprint 2R2 | 1 semana | Vinculação de aplicativos e notificações |
+| Release 3 | Sprint 1R3 | 1 semana | Alertas, testes integrados, correções e consolidação |
+| **Total** | **4 sprints** | **5 semanas** | **3 releases** |
+
+> **Atenção ao enunciado:** a introdução da atividade menciona 2 releases e 4 semanas, mas a estrutura obrigatória detalhada apresenta 3 releases e 5 semanas. Este plano segue a **tabela obrigatória**; confirmar com o professor antes da entrega.
+
+## Páginas e artefatos
+
+- [Plano de Releases e Sprints](Plano-de-Releases-e-Sprints)
+- [Requisitos e Histórias de Usuário](Requisitos-e-Historias)
+- [Arquitetura e Decisões](Arquitetura-e-Decisoes)
+- [Equipe e Responsabilidades](Equipe-e-Responsabilidades)
+- [Links e Artefatos](Links-e-Artefatos)
+- [Quadro Kanban — A4.2](Quadro-Kanban)
+- [Riscos e Pendências](Riscos-e-Pendencias)
+
+**Última atualização:** preencher data e responsável após publicação. O plano deve ser atualizado quando houver mudanças de escopo, prioridade ou distribuição de tarefas.
