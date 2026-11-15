@@ -1,12 +1,25 @@
  Equipe e Responsabilidades
 
-Preencher com os integrantes reais da equipe. Os papéis abaixo são sugestões de organização, não atribuições confirmadas.
+Esta página apresenta a divisão inicial da equipe responsável pelo desenvolvimento do projeto **Care Sync**.
 
-| Integrante | Papel / responsabilidade | GitHub |
-|---|---|---|---|
-| [Raimundo Guilherme] | Banco de Dados, requisitos, wiki e Backend | [@usuario] |
-| [Ana julia] | Frontend, wiki e Banco de Dados | [@usuario] |
-| [Maycom] | Backend, banco de dados e Segurança | [@usuario] |
+## Responsáveis pelo aplicativo
+
+Equipe responsável pelo desenvolvimento do aplicativo e de seus componentes de software.
+
+| Integrante | Área |
+|---|---|
+| Ana Julia Sampaio | Aplicativo |
+| Raimundo Guilherme | Aplicativo |
+| Maycom Junior | Aplicativo |
+
+## Responsáveis pelo protótipo físico
+
+Equipe responsável pela construção e integração do protótipo físico do dispensador.
+
+| Integrante | Área |
+|---|---|
+| *A definir* | Protótipo físico |
+
 
 ## Rotina de acompanhamento
 
