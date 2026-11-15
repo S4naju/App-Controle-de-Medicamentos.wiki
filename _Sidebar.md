@@ -5,6 +5,10 @@
 
 **Planejamento**
 - [ Plano de Releases e Sprints](Plano-de-Releases-e-Sprints)
+- [Release 1](Release-1)
+- [Release 2 - Sprint 1](Release-2---Sprint-1)
+- [Release 2 - Sprint 2](Release-2---Sprint-2)
+- [Release 3 - Sprint 1](Release-3---Sprint-1)
 
 **Documentos**
 - [ Requisitos e Histórias](Requisitos-e-Historias)
