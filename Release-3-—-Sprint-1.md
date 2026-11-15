@@ -1,4 +1,3 @@
-
 **Duração:** 1 semana  
 **Objetivo:** Consolidar o MVP, implementar alertas de atraso e resolver defeitos e dívidas técnicas prioritárias.
 
