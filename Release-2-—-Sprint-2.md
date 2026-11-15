@@ -1,4 +1,3 @@
-
 **Duração:** 1 semana  
 **Objetivo:** Permitir acesso compartilhado ao dispensador e disponibilizar notificações remotas de eventos.
 
