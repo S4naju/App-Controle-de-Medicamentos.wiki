@@ -6,7 +6,7 @@
 - [ ] Configurar o backend em C# / ASP.NET Core.
 - ~~Configurar o banco PostgreSQL no Supabase.~~
 - [ ] Criar a estrutura inicial do aplicativo React.
-- [ ] Inserir dados de teste no banco.
+- ~~ Inserir dados de teste no banco ~~
 - [ ] Preparar o firmware do ESP32.
 - [ ] Implementar comunicação inicial entre ESP32 e backend.
 
