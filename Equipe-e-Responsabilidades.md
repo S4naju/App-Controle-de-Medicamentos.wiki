@@ -16,7 +16,9 @@ Equipe responsável pela construção e integração do protótipo físico do di
 
 | Integrante | Área |
 |---|---|
-| *A definir* | Protótipo físico |
+| Hugo Lopes | Protótipo físico |
+| Michel Campos | Protótipo físico |
+| Murilo Ribeiro | Protótipo físico |
 
 
 ## Rotina de acompanhamento
