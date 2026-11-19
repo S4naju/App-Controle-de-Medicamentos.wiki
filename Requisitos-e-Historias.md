@@ -52,4 +52,4 @@ Os itens abaixo são a **base de planejamento** recuperada das decisões do proj
 | HU06 | RF06 | 2R2 | Notificação recebida |
 | HU07 | RF07 | 1R3 | Teste de atraso |
 
-**Documento oficial de requisitos da A3-PIES:** https://github.com/S4naju/App-Controle-de-Medicamentos/tree/main/docs.  
+**Documento oficial de requisitos da A3-PIES:** https://github.com/S4naju/App-Controle-de-Medicamentos/blob/main/docs/Documentação%20A1%20de%20Eng%20de%20Software.docx.pdf.  
