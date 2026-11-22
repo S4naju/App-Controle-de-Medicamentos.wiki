@@ -14,8 +14,6 @@ Os itens abaixo são a **base de planejamento** recuperada das decisões do proj
 | RF06 | Notificar retirada detectada e eventos relevantes | 2R2 |
 | RF07 | Emitir alerta crítico quando a retirada ultrapassar o prazo definido | 1R3 |
 
-> **Pendência de consistência:** o RF07 apresentado na conversa especifica **30 minutos** para alerta crítico; uma regra anterior mencionava **10 minutos** para registro de atraso/bloqueio. Confirmar se ambos coexistem ou se um substitui o outro.
-
 ## Requisitos não funcionais prioritários
 
 | Código | Descrição resumida |
