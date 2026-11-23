@@ -15,45 +15,45 @@
 ## Requisitos não funcionais
 
 
-### 2.1 Comunicação de dados, interface e interoperabilidade
+### Comunicação de dados, interface e interoperabilidade
 
 | Código | Descrição |
 |---|---|
 | RNF01 | O hardware deve comunicar-se com a nuvem utilizando o protocolo leve MQTT (com suporte a TLS), enquanto a interface web comunica-se com a API REST via HTTPS/JSON. |
 | RNF02 | A API de mensageria externa deve ser acionada via Webhooks com payload JSON padronizado em menos de 2 segundos após a validação física. |
 
-### 2.2 Confiabilidade
+### Confiabilidade
 
 | Código | Descrição |
 |---|---|
 | RNF03 | O hardware deve registrar transações não sincronizadas em memória não volátil (EEPROM/Flash) e retransmiti-las assim que a rede for restabelecida. |
 
-### 2.3 Desempenho e robustez
+### Desempenho e robustez
 
 | Código | Descrição |
 |---|---|
 | RNF04 | O tempo entre o recebimento/disparo do comando de liberação e o destravamento mecânico do compartimento (servo motor) não deve exceder 500 milissegundos. |
 
-### 2.4 Disponibilidade
+### Disponibilidade
 
 | Código | Descrição |
 |---|---|
 | RNF05 | O serviço backend e o banco de dados em nuvem devem manter disponibilidade operacional mínima de 99,5%. |
 
-### 2.5 Manutenibilidade
+### Manutenibilidade
 
 | Código | Descrição |
 |---|---|
 | RNF06 | A arquitetura do firmware deve ser modular, permitindo calibração individual do sensor de peso e dos servo motores sem refatoração do núcleo lógico. |
 
-### 2.6 Portabilidade
+### Portabilidade
 
 | Código | Descrição |
 |---|---|
 | RNF07 | A interface de gestão do cuidador deve ser um Progressive Web App (PWA) totalmente responsivo, compatível com Chrome, Safari e Edge. |
 | RNF09 | A interface do dispensador físico deve operar sem telas sensíveis ao toque, utilizando apenas feedback sonoro e luminotécnico de alto contraste. |
 
-### 2.7 Proteção e segurança
+### Proteção e segurança
 
 | Código | Descrição |
 |---|---|
@@ -62,27 +62,27 @@
 | RNF11 | O sistema deve utilizar comunicação criptografada entre o aplicativo, o backend e o banco de dados, garantindo a confidencialidade e a integridade das informações transmitidas. |
 | RNF12 | O sistema deverá impedir que comandos duplicados ou inválidos provoquem dispensações não programadas, garantindo que cada medicamento seja liberado somente conforme os horários e quantidades previamente configurados. |
 
-### 2.8 Usabilidade
+### Usabilidade
 
 | Código | Descrição |
 |---|---|
 | RNF13 | O sistema deverá apresentar uma interface responsiva, adaptando-se a computadores, tablets e smartphones sem comprometer suas funcionalidades. |
 | RNF14 | O sistema deverá apresentar mensagens claras e de fácil compreensão para indicar dispensações realizadas, falhas de funcionamento e quantidade baixa de medicamentos. |
 
-### 2.9 Restrições de projeto e tecnológicas
+### Restrições de projeto e tecnológicas
 
 | Código | Descrição |
 |---|---|
 | RNF15 | O firmware deve ser desenvolvido em C/C++ sobre o framework Arduino/ESP-IDF e a interface administrativa em React, CSS3, JavaScript e SQL. |
 | RNF16 | A comunicação entre o dispensador físico e o servidor deverá utilizar o protocolo MQTT, sendo o firmware do microcontrolador desenvolvido em C++. |
 
-### 2.10 Restrições legais
+### Restrições legais
 
 | Código | Descrição |
 |---|---|
 | RNF17 | O sistema deverá observar a Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018), garantindo o tratamento adequado dos dados pessoais e de saúde dos usuários, incluindo medidas de proteção e acesso restrito. |
 
-## 3. Regras de negócio
+## Regras de negócio
 
 As regras de negócio definem condições que devem ser respeitadas durante a operação do Care Sync.
 
@@ -96,7 +96,7 @@ As regras de negócio definem condições que devem ser respeitadas durante a op
 
 O projeto estabelece um limite de referência de **7 dias** para o período de permanência dos medicamentos no dispensador, com emissão de alerta ao cuidador quando esse limite for atingido. Esse prazo é uma referência definida na documentação do projeto e não substitui as orientações específicas de conservação de cada medicamento.
 
-## 4. Histórias de usuário selecionadas
+## Histórias de usuário selecionadas
 
 As histórias abaixo representam as funcionalidades selecionadas para especificação do MVP. Cada história apresenta seu objetivo, requisitos relacionados e critérios de aceitação.
 
