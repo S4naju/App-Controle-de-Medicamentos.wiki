@@ -1,6 +1,6 @@
-## 1. Requisitos funcionais
+## Requisitos funcionais
 
-Os requisitos funcionais definem as funcionalidades que o sistema Care Sync deverá oferecer.
+
 
 | Código | Descrição | Sprint prevista |
 |---|---|---|
@@ -12,9 +12,8 @@ Os requisitos funcionais definem as funcionalidades que o sistema Care Sync deve
 | RF06 | O backend deve disparar notificações automáticas pelo aplicativo informando a retirada do medicamento ao cuidador. | 2R2 |
 | RF07 | O sistema deve emitir alerta crítico de dose atrasada caso a retirada não ocorra em até 30 minutos após o alarme inicial. | 1R3 |
 
-## 2. Requisitos não funcionais
+## Requisitos não funcionais
 
-Os requisitos não funcionais estabelecem critérios de qualidade, desempenho, segurança, confiabilidade, compatibilidade e restrições tecnológicas para o sistema.
 
 ### 2.1 Comunicação de dados, interface e interoperabilidade
 
