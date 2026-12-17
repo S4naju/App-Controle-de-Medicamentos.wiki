@@ -2,14 +2,7 @@
 
 ## Arquitetura proposta
 
-Trechos para substituir nas páginas desatualizadas.
-
-**Home → Solução proposta**, troque a linha do backend por:
-
-> - **Backend:** Python + FastAPI (API REST), com ponte MQTT para o dispensador.
-> - **Comunicação com o dispensador:** MQTT com TLS no broker EMQX (tópicos em `docs/integracao-mqtt-esp32.md`).
-
-**Arquitetura e Decisões**, troque o diagrama e a tabela por:
+**Arquitetura e Decisões**
 
 ```mermaid
 flowchart LR
