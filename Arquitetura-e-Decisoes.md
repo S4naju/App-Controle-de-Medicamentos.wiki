@@ -2,8 +2,6 @@
 
 ## Arquitetura proposta
 
-**Arquitetura e Decisões**
-
 ```mermaid
 flowchart LR
     A[App PWA - React] <-->|HTTPS/JSON| B[API FastAPI]
