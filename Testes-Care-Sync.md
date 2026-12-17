@@ -44,13 +44,3 @@ Os artefatos estão no repositório; esta página resume e aponta para cada um.
 | DEF-01 | Média | No cadastro de dispensador com "+ Novo paciente", se o dispensador falhar (ex.: MAC já cadastrado), o paciente fica criado sem dispensador, e cada nova tentativa cria outro paciente igual. |
 | DEF-02 | Baixa | E-mail como `ana@caresync` passa no navegador, mas a API recusa e o app mostra a mensagem técnica em inglês ("value is not a valid email address"). |
 
-## Como executar
-
-```bash
-npm install
-npx playwright install chromium
-npm run test:e2e                 # executa os testes
-npm run test:e2e:relatorio       # atualiza o relatório e as evidências
-npx playwright show-report tests/e2e/relatorio-html
-cd backend && pytest             # testes unitários
-```
