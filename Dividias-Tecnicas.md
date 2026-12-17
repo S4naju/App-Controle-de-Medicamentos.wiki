@@ -3,7 +3,6 @@
 Esta página lista as dívidas técnicas (DT) identificadas ao longo do projeto Care Sync, intencionais (assumidas pela equipe para cumprir prazos) e não intencionais (percebidas depois, em etapas posteriores). Cada dívida tem uma tarefa no quadro Kanban do projeto, marcada com a etiqueta `divida-tecnica`.
 
 - **Quadro Kanban:** [GitHub Projects](https://github.com/users/S4naju/projects/8/views/1)
-- **Todas as tarefas de DT:** [issues com a etiqueta divida-tecnica](https://github.com/S4naju/App-Controle-de-Medicamentos/issues?q=label%3Adivida-tecnica)
 
 ## Como classificamos
 
