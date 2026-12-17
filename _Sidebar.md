@@ -15,3 +15,4 @@
 - [ Equipe e Responsabilidades](Equipe-e-Responsabilidades)
 - [ Links e Artefatos](Links-e-Artefatos)
 - [ Riscos e Pendências](Riscos-e-Pendencias)
+- [ Testes Care Sync](Testes-Care-Sync)
