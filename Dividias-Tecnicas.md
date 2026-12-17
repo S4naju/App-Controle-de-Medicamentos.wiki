@@ -136,7 +136,7 @@ Esta página lista as dívidas técnicas (DT) identificadas ao longo do projeto 
 
 ### DT-13 — Especificar casos de teste e automatizar testes do front (E2E)
 
-- **Tipo:** Testes · **Origem:** Não intencional · **Situação:** Tratamento em andamento (PR [#45](https://github.com/S4naju/App-Controle-de-Medicamentos/pull/45)) · **Tarefa:** [#83](https://github.com/users/S4naju/projects/8/views/1?pane=issue&itemId=346069935&issue=S4naju%7CApp-Controle-de-Medicamentos%7C83)
+- **Tipo:** Testes · **Origem:** Não intencional · **Situação:** Tratamento em andamento · **Tarefa:** [#83](https://github.com/users/S4naju/projects/8/views/1?pane=issue&itemId=346069935&issue=S4naju%7CApp-Controle-de-Medicamentos%7C83)
 - **Descrição:** Até a Release 3 não havia casos de teste especificados nem teste automatizado do front; só testes unitários do backend.
 - **Evidência:** Issues #35 e #31; ausência de `tests/e2e` na main.
 - **Tratamento:** PR #45 adiciona plano e casos de teste (classes de equivalência e valores-limite), 43 casos Playwright e 29 testes unitários de valores-limite.
