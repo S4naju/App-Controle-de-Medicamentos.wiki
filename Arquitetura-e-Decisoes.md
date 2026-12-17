@@ -2,34 +2,35 @@
 
 ## Arquitetura proposta
 
+Trechos para substituir nas páginas desatualizadas.
+
+**Home → Solução proposta**, troque a linha do backend por:
+
+> - **Backend:** Python + FastAPI (API REST), com ponte MQTT para o dispensador.
+> - **Comunicação com o dispensador:** MQTT com TLS no broker EMQX (tópicos em `docs/integracao-mqtt-esp32.md`).
+
+**Arquitetura e Decisões**, troque o diagrama e a tabela por:
+
 ```mermaid
 flowchart LR
-    A[Aplicativo web/móvel] <-->|HTTPS| B[Backend C# / ASP.NET Core]
-    B <-->|Conexão segura| C[(Supabase PostgreSQL)]
-    B <-->|Mensagens autenticadas| D[ESP32]
-    D --> E[Servo, LED e buzzer]
-    F[Sensor de peso] --> D
+    A[App PWA - React] <-->|HTTPS/JSON| B[API FastAPI]
+    B <-->|SQL / PostgREST| C[(Supabase: PostgreSQL + Auth)]
+    B <-->|MQTT + TLS| D[Broker EMQX]
+    D <-->|MQTT + TLS| E[Dispensador ESP32]
 ```
 
-A comunicação exata entre backend e ESP32 (por exemplo, MQTT) deverá ser confirmada e documentada pela equipe. O diagrama representa a arquitetura **planejada**, não a implementação concluída.
-
-## Decisões
-
-| Tema | Definição atual |
+| Camada | Tecnologia |
 |---|---|
-| Plataforma de dados | PostgreSQL / Supabase |
-| Backend | C# / ASP.NET Core |
-| Hardware | ESP32 e firmware em C++ |
-| Confirmação física | Sensor de peso detecta retirada, não ingestão |
-| Programação de doses | Intervalos configurados, não lista obrigatória de horários fixos |
-| Compartilhamento | Acesso de múltiplos aplicativos ao mesmo dispensador após autorização |
-| Segurança | Autorização por dispositivo, credenciais protegidas, comunicação criptografada |
+| Front-end | React + Vite (PWA) |
+| Backend | Python + FastAPI |
+| Banco e autenticação | PostgreSQL e Auth no Supabase |
+| Mensageria | MQTT com TLS (EMQX) |
+| Firmware | C++ (Arduino) no ESP32 |
 
-## Questões em aberto
+**Riscos e Pendências → Registro de mudanças**, acrescente:
 
-- Estratégia de notificações e comportamento com app fechado.
-- Regra de retomada após retirada muito atrasada, a validar com orientação de administração do medicamento.
-- Persistência offline e sincronização do ESP32.
-- Modelo final de permissões (edição ou apenas leitura para cada vínculo).
-
-**Documento de decisões arquiteturais oficial:** [INSERIR LINK].
+| Data | Mudança | Motivo | Responsável |
+|---|---|---|---|
+| (data da decisão) | Backend trocado de C#/ASP.NET Core para Python/FastAPI | (preencher o motivo) | Equipe |
+| (data da decisão) | Retirada detectada por sensor de presença IR no lugar do sensor de peso | (preencher o motivo) | Equipe de IoT |
+| 16/12/2026 | Criada a página Dívidas Técnicas e as tarefas `divida-tecnica` no Kanban | Atividade de gestão de DT | Equipe |
