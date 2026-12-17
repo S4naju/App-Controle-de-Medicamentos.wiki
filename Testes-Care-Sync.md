@@ -2,8 +2,6 @@
 Testes de sistema (End-to-End) com o **Playwright**, aplicando classes de equivalência e análise de valores-limite.
 Os artefatos estão no repositório; esta página resume e aponta para cada um.
 
-> Artefatos entregues no [PR #45](https://github.com/S4naju/App-Controle-de-Medicamentos/pull/45). Os links abaixo apontam para a branch `main` e funcionam depois do merge.
-
 ## Resumo da última execução
 
 | Item | Valor |
