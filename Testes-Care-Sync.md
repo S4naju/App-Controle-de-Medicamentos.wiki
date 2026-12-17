@@ -1,6 +1,4 @@
 
-# Testes
-
 Atividade de testes de sistema (End-to-End) com o **Playwright**, aplicando classes de equivalência e análise de valores-limite.
 Os artefatos estão no repositório; esta página resume e aponta para cada um.
 
