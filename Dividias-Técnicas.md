@@ -177,8 +177,7 @@ Esta página lista as dívidas técnicas (DT) identificadas ao longo do projeto 
 - **Evidência:** Aba Issues e quadro Kanban; `git log`.
 - **Tratamento:** Revisar o quadro (fechar o que está pronto, marcar release e responsável) e combinar um padrão de commit (ex.: `tipo: o que mudou`).
 
-## Correções prontas para a Wiki (DT-02 e DT-03)
 
 
 
-**Release 1**, troque "Configurar o backend em C# / ASP.NET Core." por "Configurar o backend em Python/FastAPI (substituiu C#/ASP.NET, ver DT-02)."
+
