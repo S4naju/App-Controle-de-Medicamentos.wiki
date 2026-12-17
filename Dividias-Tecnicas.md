@@ -4,7 +4,6 @@ Esta página lista as dívidas técnicas (DT) identificadas ao longo do projeto 
 
 - **Quadro Kanban:** [GitHub Projects](https://github.com/users/S4naju/projects/8/views/1)
 - **Todas as tarefas de DT:** [issues com a etiqueta divida-tecnica](https://github.com/S4naju/App-Controle-de-Medicamentos/issues?q=label%3Adivida-tecnica)
-- **Pagamento das dívidas no código:** PR [#63](https://github.com/S4naju/App-Controle-de-Medicamentos/pull/63)
 
 ## Como classificamos
 
